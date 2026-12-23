@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jarvis-agent"
+version = "0.1.0"
+description = "Autonomous voice-driven schedule/task agent backend (LangGraph + Gemini + Firestore)."
+requires-python = ">=3.11"
+
+[tool.setuptools]
+packages = ["jarvis_agent"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
